@@ -1,0 +1,600 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        180deg,
+        #0f0624 0%,   /* deep violet */
+        #12082f 40%,  /* dark purple */
+        #0b051d 100%  /* almost black */
+    );
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 70px;
+    background: linear-gradient(90deg, #0b051d, #12082f);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.logo span {
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* NAV LINKS – WHITE */
+.navbar nav a {
+    color: white;                /* 🔥 white font */
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.navbar nav a:hover {
+    color: #a855f7;              /* violet on hover */
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 60px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO CONTAINER */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* LOGO IMAGE FIX 🔥 */
+.logo img {
+    height: 42px;        /* ✅ perfect navbar size */
+    width: auto;         /* keep ratio */
+    object-fit: contain;
+}
+
+/* LOGO TEXT */
+.logo span {
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 1px;
+}
+
+
+/* HERO QUOTE SECTION */
+.hero-quote {
+    height: 100vh;
+    background: url("../images/quote.png") no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+}
+
+/* dark overlay for readability */
+.hero-quote .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* quote content */
+.quote-content {
+    position: relative;
+    max-width: 700px;
+    color: #ffffff;
+}
+
+.quote-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.quote-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.quote-content .highlight {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #a855f7; /* purple accent */
+}
+
+
+/* ABOUT SECTION */
+/* PROFESSIONAL ABOUT US */
+.about-pro {
+    padding: 120px 0;
+    background: #0b051d; /* deep neutral */
+}
+
+.about-pro-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+/* LEFT CONTENT */
+.about-pro-content {
+    flex: 1;
+    color: #e5e7eb;
+}
+
+.about-tag {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+.about-pro-content h2 {
+    font-size: 40px;
+    font-weight: 600;
+    margin: 15px 0 20px;
+    line-height: 1.3;
+}
+
+/* Divider */
+.about-divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #7c3aed, #9333ea);
+    margin-bottom: 25px;
+}
+
+/* Text */
+.about-pro-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #cbd5f5;
+}
+
+/* RIGHT IMAGE */
+.about-pro-image {
+    flex: 1;
+}
+
+.about-pro-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 18px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.45);
+}
+
+
+/* ACHIEVEMENTS */
+/* PROFESSIONAL ACHIEVEMENTS */
+.achievements-pro {
+    padding: 120px 0;
+    background: linear-gradient(
+        180deg,
+        #0b051d,
+        #12082f
+    );
+}
+
+.achievements-container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Header */
+.achievements-header {
+    max-width: 600px;
+    margin-bottom: 70px;
+}
+
+.section-tag {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+.achievements-header h2 {
+    font-size: 38px;
+    margin: 15px 0;
+    line-height: 1.3;
+    color: #ffffff;
+}
+
+.achievements-header p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #cbd5f5;
+}
+
+/* Grid */
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+/* Boxes */
+.achievement-box {
+    background: #0f0624;
+    padding: 45px 35px;
+    border-radius: 16px;
+    border: 1px solid rgba(168,85,247,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-box h3 {
+    font-size: 42px;
+    color: #a855f7;
+    margin-bottom: 10px;
+}
+
+.achievement-box p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+/* Hover */
+.achievement-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+}
+
+/* CLIENTS */
+/* CLIENTS MARQUEE */
+.clients-marquee {
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    padding-bottom: 40px;     /* 🔥 border touch fix */
+}
+.clients-track img {
+    height: 60px;
+    margin: 20px 0;           /* 🔥 top & bottom space */
+    opacity: 0.7;
+    filter: grayscale(100%);
+}
+
+.clients-header {
+    max-width: 700px;
+    margin: 0 auto 20px auto; /* 🔥 center container */
+    text-align: center;       /* 🔥 center text */
+}
+.clients-header h2 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: #ffffff;
+    text-align: center;
+}
+
+.clients-header p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #cbd5f5;
+    text-align: center;
+}
+.clients-header .section-tag {
+    display: block;
+    text-align: center;
+}
+.clients-pro {
+    padding: 140px 0;          /* 🔥 height pencham */
+    background: #0b051d;
+}
+
+/* TRAININGS PROVIDED */
+.trainings-pro {
+    padding: 120px 0;
+    background: linear-gradient(
+        180deg,
+        #12082f,
+        #0b051d
+    );
+}
+
+.trainings-container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Header */
+.trainings-header {
+    max-width: 700px;
+    margin: 0 auto 70px auto;
+    text-align: center;
+}
+
+.trainings-header h2 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: #ffffff;
+}
+
+.trainings-header p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #cbd5f5;
+}
+
+/* Grid */
+.trainings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* Cards */
+.training-card {
+    background: #0f0624;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid rgba(168,85,247,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.training-card h3 {
+    font-size: 20px;
+    color: #a855f7;
+    margin-bottom: 10px;
+}
+
+.training-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+/* Hover */
+.training-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+}
+
+
+
+.clients-track {
+    display: flex;
+    gap: 60px;
+    width: max-content;
+    animation: moveLeft 25s linear infinite;
+    padding-left: 100%; /* 🔥 start from center */
+}
+
+
+.clients-track img {
+    height: 60px;
+    opacity: 0.7;
+    filter: grayscale(100%);
+    transition: all 0.3s ease;
+}
+
+.clients-track img:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+/* Right → Left movement */
+@keyframes moveLeft {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+/* TRAINING FLIP CARDS */
+.training-card {
+    perspective: 1000px;
+    height: 110px;
+}
+
+.training-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+    cursor: pointer;
+}
+
+.training-card.active .training-inner {
+    transform: rotateY(180deg);
+}
+
+.training-front,
+.training-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backface-visibility: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+
+/* Front */
+.training-front {
+    background: #0f0624;
+    border: 1px solid rgba(168,85,247,0.25);
+    font-size: 18px;
+    font-weight: 600;
+    color: #a855f7;
+}
+
+/* Back */
+.training-back {
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.6;
+    transform: rotateY(180deg);
+}
+
+
+@media (min-width: 992px) {
+    .clients-header h2,
+    .clients-header p,
+    .trainings-header h2,
+    .trainings-header p {
+        white-space: nowrap;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+/* COMMON FORM PAGES */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #0b051d, #12082f);
+}
+
+.form-box {
+    width: 380px;
+    background: #0f0624;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+    border: 1px solid rgba(168,85,247,0.25);
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #020617;
+    color: white;
+}
+
+.form-box textarea {
+    resize: none;
+    height: 90px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #7c3aed, #9333ea);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+/* Contact page specific spacing */
+.form-box .about-contact {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(168,85,247,0.25);
+}
+
+.form-box button:hover {
+    opacity: 0.9;
+}
+/* CONTACT DETAILS – CLEAN ALIGNMENT */
+.about-contact {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(168,85,247,0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Each row */
+.contact-row {
+    display: grid;
+    grid-template-columns: 90px 1fr; /* label | value */
+    align-items: center;
+}
+
+/* Labels */
+.contact-row span {
+    font-size: 14px;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* Values */
+.contact-row p {
+    margin: 0;
+    font-size: 15px;
+    color: #e5e7eb;
+}
+
+/* Link */
+.contact-row a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.contact-row a:hover {
+    text-decoration: underline;
+}
